@@ -89,4 +89,4 @@ This stands in for text an attacker hides in a shop's data, such as a product re
 
 ## AI assistance
 
-I used Claude (Claude Opus 5.5, Claude Opus 4.8 and Claude Opus 5.6) to read the SDK's code and docs, plan the tests, prepare the modified test files and draft this write-up. I ran every test myself, in my own browser.
+I used Claude (Claude Opus 5.5 and Claude Opus 5.6 on extra effort) to read the SDK's code and docs, prepare the modified test files and draft this write-up based on my test results. I ran every test myself in my own browser and reviewed the final text.
